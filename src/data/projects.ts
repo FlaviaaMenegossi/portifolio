@@ -1,7 +1,7 @@
 import agendaContato from '../assets/images/projects/agenda-contato.webp';
 import calculadoraImc from '../assets/images/projects/calculadora-imc.webp';
-import divertidamente from '../assets/images/projects/divertidamente.webp';
 import efood from '../assets/images/projects/efood.webp';
+import landingpageFernanda from '../assets/images/projects/landingpage-fernanda.webp';
 import emailMarketingNike from '../assets/images/projects/email-marketing-nike.webp';
 import eventoAniversario from '../assets/images/projects/evento-aniversario.webp';
 
@@ -35,12 +35,13 @@ export const projects: Project[] = [
     repo: 'https://github.com/FlaviaaMenegossi/calculadora-imc',
   },
   {
-    title: 'Divertida Mente 2',
-    description: 'Landing page temática do filme Divertida Mente 2, com layout responsivo.',
-    stack: ['HTML', 'Sass', 'JavaScript', 'Gulp'],
-    image: divertidamente,
-    link: 'https://divertidamente-delta.vercel.app',
-    repo: 'https://github.com/FlaviaaMenegossi/divertidamente',
+    title: 'Landing page Fernanda Menegossi',
+    description:
+      'Site profissional feito do zero, com animações ao rolar, conteúdo vindo de uma API e formulário com validação.',
+    stack: ['React', 'TypeScript', 'Redux Toolkit', 'Formik'],
+    image: landingpageFernanda,
+    link: 'https://projeto-landingpage-fernanda.vercel.app',
+    repo: 'https://github.com/FlaviaaMenegossi/projeto_landingpage_fernanda',
   },
   {
     title: 'eFood',
