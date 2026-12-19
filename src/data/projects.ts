@@ -3,7 +3,7 @@ import calculadoraImc from '../assets/images/projects/calculadora-imc.webp';
 import efood from '../assets/images/projects/efood.webp';
 import landingpageFernanda from '../assets/images/projects/landingpage-fernanda.webp';
 import emailMarketingNike from '../assets/images/projects/email-marketing-nike.webp';
-import eventoAniversario from '../assets/images/projects/evento-aniversario.webp';
+import conviteCasamento from '../assets/images/projects/convite-casamento.webp';
 
 export type Project = {
   title: string;
@@ -61,11 +61,12 @@ export const projects: Project[] = [
     repo: 'https://github.com/FlaviaaMenegossi/email_marketing_nike',
   },
   {
-    title: 'Convite de Aniversário',
-    description: 'Página de evento com contagem regressiva e confirmação de presença.',
-    stack: ['HTML', 'Sass', 'JavaScript', 'Gulp'],
-    image: eventoAniversario,
-    link: 'https://projeto-evento-aniversario-five.vercel.app',
-    repo: 'https://github.com/FlaviaaMenegossi/projeto-evento-aniversario',
+    title: 'Convite de Casamento',
+    description:
+      'Convite digital com abertura animada em envelope, contagem regressiva e confirmação de presença salva numa planilha.',
+    stack: ['React', 'TypeScript', 'Redux Toolkit', 'styled-components'],
+    image: conviteCasamento,
+    link: 'https://convite-flavia-vinicius.vercel.app',
+    repo: 'https://github.com/FlaviaaMenegossi/convite_casamento',
   },
 ];
