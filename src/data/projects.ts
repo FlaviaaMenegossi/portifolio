@@ -2,7 +2,7 @@ import agendaContato from '../assets/images/projects/agenda-contato.webp';
 import calculadoraImc from '../assets/images/projects/calculadora-imc.webp';
 import efood from '../assets/images/projects/efood.webp';
 import landingpageFernanda from '../assets/images/projects/landingpage-fernanda.webp';
-import emailMarketingNike from '../assets/images/projects/email-marketing-nike.webp';
+import patinha from '../assets/images/projects/patinha.webp';
 import conviteCasamento from '../assets/images/projects/convite-casamento.webp';
 
 export type Project = {
@@ -53,12 +53,13 @@ export const projects: Project[] = [
     repo: 'https://github.com/FlaviaaMenegossi/projeto-efood',
   },
   {
-    title: 'E-mail Marketing Nike',
-    description: 'Newsletter no estilo Nike, com HTML e CSS inline compatíveis com clientes de e-mail.',
-    stack: ['HTML', 'CSS inline'],
-    image: emailMarketingNike,
-    link: 'https://email-marketing-nike.vercel.app',
-    repo: 'https://github.com/FlaviaaMenegossi/email_marketing_nike',
+    title: 'Patinha',
+    description:
+      'E-commerce para pets com login, carrinho, frete por CEP, pedidos salvos no banco e pagamento com Mercado Pago em modo de teste.',
+    stack: ['React', 'TypeScript', 'Supabase', 'Mercado Pago'],
+    image: patinha,
+    link: 'https://patinha-tau.vercel.app',
+    repo: 'https://github.com/FlaviaaMenegossi/patinha',
   },
   {
     title: 'Convite de Casamento',
